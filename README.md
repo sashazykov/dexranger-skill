@@ -14,14 +14,14 @@ The fastest way to install across any supported agent. Requires [Node.js](https:
 
 ```bash
 # Install to a specific agent
-npx skills add user/dexranger-skill -a claude-code
-npx skills add user/dexranger-skill -a codex
-npx skills add user/dexranger-skill -a gemini-cli
-npx skills add user/dexranger-skill -a cursor
-npx skills add user/dexranger-skill -a opencode
+npx skills add sashazykov/dexranger-skill -a claude-code
+npx skills add sashazykov/dexranger-skill -a codex
+npx skills add sashazykov/dexranger-skill -a gemini-cli
+npx skills add sashazykov/dexranger-skill -a cursor
+npx skills add sashazykov/dexranger-skill -a opencode
 
 # Install to all detected agents at once
-npx skills add user/dexranger-skill --all
+npx skills add sashazykov/dexranger-skill --all
 ```
 
 See [skills.sh](https://skills.sh/) for the full list of supported agents.
